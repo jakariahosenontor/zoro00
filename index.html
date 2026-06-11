@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoro00</title>
+    <script>
+      // Suppress standard extension/sandbox errors (e.g. MetaMask) inside iframes
+      window.addEventListener('error', function(event) {
+        if (event.message && (
+          event.message.indexOf('Cannot set property fetch of') !== -1 ||
+          event.message.indexOf('has only a getter') !== -1 ||
+          (event.message.indexOf('fetch') !== -1 && event.message.indexOf('getter') !== -1)
+        )) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function(event) {
+        if (event.reason && event.reason.message && (
+          event.reason.message.indexOf('Cannot set property fetch of') !== -1 ||
+          event.reason.message.indexOf('has only a getter') !== -1 ||
+          (event.reason.message.indexOf('fetch') !== -1 && event.reason.message.indexOf('getter') !== -1)
+        )) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+        }
+      }, true);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

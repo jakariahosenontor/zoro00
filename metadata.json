@@ -1,0 +1,6 @@
+{
+  "name": "Zoro00",
+  "description": "Zoro00 is a premier mobile-first full-fidelity gaming hub featuring live match categories, slot games, a comprehensive financial wallet center, and an interactive gaming simulator center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
